@@ -2,6 +2,8 @@
 
 In this wiki you will find all the information on how-to use it.
 
+> Please follow the next order to better comprehension
+
 Contents:
 
 - [Configure](https://github.com/mercadopago/px-nodejs/wiki/Configure) - Valid and Invalid configurations
