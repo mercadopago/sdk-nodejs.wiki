@@ -4,5 +4,5 @@ In this wiki you will find all the information on how-to use the SDK.
 
 Contents:
 
-- [Configuration]() - Valid and Invalid configurations
+- [Configure](https://github.com/mercadopago/px-nodejs/wiki/Configure) - Valid and Invalid configurations
 - [Callbacks and Promises]()
