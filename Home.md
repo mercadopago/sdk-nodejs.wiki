@@ -5,4 +5,5 @@ In this wiki you will find all the information on how-to use the SDK.
 Contents:
 
 - [Configure](https://github.com/mercadopago/px-nodejs/wiki/Configure) - Valid and Invalid configurations
+- [Sandbox Mode](https://github.com/mercadopago/px-nodejs/wiki/Sandbox-Mode)
 - [Callbacks & Promises](https://github.com/mercadopago/px-nodejs/wiki/Callbacks-&-Promises) - How to use them
