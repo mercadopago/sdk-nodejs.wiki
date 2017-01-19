@@ -9,4 +9,5 @@ Contents:
 - [Configure](https://github.com/mercadopago/px-nodejs/wiki/Configure) - Valid and Invalid configurations
 - [Sandbox Mode](https://github.com/mercadopago/px-nodejs/wiki/Sandbox-Mode) - Test your development
 - [Callbacks & Promises](https://github.com/mercadopago/px-nodejs/wiki/Callbacks-&-Promises) - How to use them
-- [Architecture](https://github.com/mercadopago/px-nodejs/wiki/Architecture) - The structure of the SDK
+- [Architecture](https://github.com/mercadopago/px-nodejs/wiki/Architecture) - How is structured
+- [SDK Instantiation](https://github.com/mercadopago/px-nodejs/wiki/SDK-Instantiation) - Start using the SDK
