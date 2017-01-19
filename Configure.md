@@ -18,6 +18,13 @@ mercadopago.configure({
 
 ```javascript
 mercadopago.configure({
+    sandbox: true,
+    access_token: 'ACCESS_TOKEN'
+});
+```
+
+```javascript
+mercadopago.configure({
     client_id: 'CLIENT_ID',
     client_secret: 'CLIENT_SECRET'
 });
