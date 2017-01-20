@@ -56,4 +56,4 @@ mercadopago.connect.getCredentialsAndConfigure('ACCESS_TOKEN','AUTHORIZATION_COD
 });
 ```
 
-Once you do this, the SDK will be configure with your user. The operations that you perform are going to be made with your name. The output of this function will be the same as getCredentials.
+Once you do this, the SDK will be configure with your user. The operations that you perform are going to be made with your name. The output of this function will be the same as _getCredentials_.
