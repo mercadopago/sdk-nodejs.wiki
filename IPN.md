@@ -96,4 +96,4 @@ mercadopagoIpnResponse {
 }
 ```
 
-Inside the response you will find the **topic** received on the request, so you dont need to get the value from the request.
+Inside the response you will find the **topic** received on the request, so you dont need to get the value from it.
