@@ -13,8 +13,8 @@ Contents:
 - [Architecture](https://github.com/mercadopago/px-nodejs/wiki/Architecture) - How is structured
 - [Usage](https://github.com/mercadopago/px-nodejs/wiki/Usage) - Using the resources and executing operations
 - [Schema Validation](https://github.com/mercadopago/px-nodejs/wiki/Schema-Validation) - Automatic Payload Validation
-- [Pagination](https://github.com/mercadopago/px-nodejs/wiki/Schema-Validation) - Automatic Response Pagination
-- [IPN](https://github.com/mercadopago/px-nodejs/wiki/Schema-Validation) - Automatic IPN Notifications Manager
+- [Pagination](https://github.com/mercadopago/px-nodejs/wiki/Pagination) - Automatic Response Pagination
+- [IPN](https://github.com/mercadopago/px-nodejs/wiki/IPN) - Automatic IPN Notifications Manager
 
 Resources:
 - [Payment](https://github.com/mercadopago/px-nodejs/wiki/Payment)
