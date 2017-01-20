@@ -168,6 +168,16 @@ payment.get = requestManager.describe({
 mercadopago.payment.get(1, {}, function (){});
 ```
 
+```javascript
+customers.cards.get = requestManager.describe({
+  path: '/v1/customers/:id/cards/:card_id',
+  method: 'GET'
+});
+
+// Getting the card 10 from the customer 1
+mercadopago.customers.cards.get(1, 10, {}, function ()  {});
+```
+
 #### With Payload
 POST, PUT, PATH: This are going to match the variables with the ones on the payload. Let's see an example:
 
