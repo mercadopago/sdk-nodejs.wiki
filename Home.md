@@ -12,3 +12,6 @@ Contents:
 - [Callbacks & Promises](https://github.com/mercadopago/px-nodejs/wiki/Callbacks-&-Promises) - How to use them
 - [Architecture](https://github.com/mercadopago/px-nodejs/wiki/Architecture) - How is structured
 - [Usage](https://github.com/mercadopago/px-nodejs/wiki/Usage) - Using the resources and executing operations
+
+Resources:
+- [Payment](https://github.com/mercadopago/px-nodejs/wiki/Payment)
