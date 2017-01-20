@@ -12,6 +12,7 @@ Contents:
 - [Callbacks & Promises](https://github.com/mercadopago/px-nodejs/wiki/Callbacks-&-Promises) - How to use them
 - [Architecture](https://github.com/mercadopago/px-nodejs/wiki/Architecture) - How is structured
 - [Usage](https://github.com/mercadopago/px-nodejs/wiki/Usage) - Using the resources and executing operations
+- [Schema Validation](https://github.com/mercadopago/px-nodejs/wiki/Schema-Validation) - Automatic Payload Validation
 
 Resources:
 - [Payment](https://github.com/mercadopago/px-nodejs/wiki/Payment)
