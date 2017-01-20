@@ -30,7 +30,7 @@ Resources:
 
 [**Pre Approval**](https://github.com/mercadopago/px-nodejs/wiki/Pre-Approval)
 
-[**Customers**](https://github.com/mercadopago/px-nodejs/wiki/Customers)
+[**Customers & Cards**](https://github.com/mercadopago/px-nodejs/wiki/Customers-&-Cards)
 
 [**Merchant Orders**](https://github.com/mercadopago/px-nodejs/wiki/Merchant-Orders)
 
