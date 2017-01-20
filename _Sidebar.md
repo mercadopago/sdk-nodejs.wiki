@@ -24,4 +24,4 @@ Contents:
 
 Resources:
 
-- [Payment](https://github.com/mercadopago/px-nodejs/wiki/Payment)
+[**Payment**](https://github.com/mercadopago/px-nodejs/wiki/Payment)
