@@ -194,6 +194,20 @@ mercadopago.payment.update({
 }, function (){});
 ```
 
+```javascript
+customers.cards.update = requestManager.describe({
+  path: '/v1/customers/:id/cards/:card_id',
+  method: 'PUT'
+});
+
+// Calling the update
+mercadopago.customers.cards.update({
+  id: 1,
+  card_id: 10,
+  expiration_year: 2020
+}, function (){});
+```
+
 The path variable name must be the same in the payload. All the names already are the same ones that you need to send on the update.
 
 A good example will be:
