@@ -1,14 +1,48 @@
 The methods available on payment are:
 
 - create - Create a Payment
+
+```javascript
+mercadopago.payment.create(payload, configurations, callback);
+````
+
 - update - Update a Payment
+
+```javascript
+mercadopago.payment.update(payload, configurations, callback);
+````
+
 - get - Get a Payment
+
+```javascript
+mercadopago.payment.get(id, configurations, callback);
+````
+
 - search - Searching Payments
 
+```javascript
+mercadopago.payment.search(configurations, callback);
+````
+
 Wrapper Methods:
+
 - cancel - Cancel a Payment
+
+```javascript
+mercadopago.payment.cancel(id, configurations, callback);
+````
+
 - refund - Refund a Payment
+
+```javascript
+mercadopago.payment.refund(id, configurations, callback);
+````
+
 - refundPartial - Refund partial amount from a Payment
+
+```javascript
+mercadopago.payment.refundPartial(refundObject, configurations, callback);
+````
 
 The method functionality was already explain here.
 
