@@ -7,6 +7,7 @@ The SDK exports a JSON object exposing the resources to the integrator. You can 
 - preapproval
 - customers
 - merchant_orders
+- money_requests
 - connect
 - ipn
 
