@@ -14,8 +14,8 @@ Contents:
 - [Usage](https://github.com/mercadopago/px-nodejs/wiki/Usage) - Using the resources and executing operations
 - [Backward Compatibility](https://github.com/mercadopago/px-nodejs/wiki/Backward-Compatibility) - Support for previous versions
 - [Schema Validation](https://github.com/mercadopago/px-nodejs/wiki/Schema-Validation) - Automatic Payload Validation
-- [Pagination](https://github.com/mercadopago/px-nodejs/wiki/Pagination) - Automatic Response Pagination
 - [Response & Error](https://github.com/mercadopago/px-nodejs/wiki/Response-&-Error) - MercadoPago Custom Responses and Errors
+- [Pagination](https://github.com/mercadopago/px-nodejs/wiki/Pagination) - Automatic Response Pagination
 - [IPN](https://github.com/mercadopago/px-nodejs/wiki/IPN) - Automatic IPN Notifications Manager
 
 Resources:
