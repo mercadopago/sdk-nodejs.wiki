@@ -16,7 +16,7 @@ Contents:
 - [Schema Validation](https://github.com/mercadopago/px-nodejs/wiki/Schema-Validation) - Automatic Payload Validation
 - [Response & Error](https://github.com/mercadopago/px-nodejs/wiki/Response-&-Error) - MercadoPago Custom Responses and Errors
 - [Pagination](https://github.com/mercadopago/px-nodejs/wiki/Pagination) - Automatic Response Pagination
-- [IPN](https://github.com/mercadopago/px-nodejs/wiki/IPN) - Automatic IPN Notifications Manager
+- [IPN Notifications](https://github.com/mercadopago/px-nodejs/wiki/IPN-Notifications) - Automatic IPN Notifications Manager
 
 Resources:
 * [Payment](https://github.com/mercadopago/px-nodejs/wiki/Payment)
