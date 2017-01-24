@@ -22,7 +22,7 @@ Contents:
 
 [**Pagination**](https://github.com/mercadopago/px-nodejs/wiki/Pagination)
 
-[**IPN**](https://github.com/mercadopago/px-nodejs/wiki/IPN)
+[**IPN**](https://github.com/mercadopago/px-nodejs/wiki/IPN-Notifications)
 
 Resources:
 
