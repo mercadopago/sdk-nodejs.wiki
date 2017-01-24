@@ -70,12 +70,14 @@ mercadopago.payment.search({
 });
 ```
 
-Then, you receive the next page. This seems to much work. To solve this, we inject two methods to the response:
+Then, you receive the next page or de previous page. This seems to much work. To solve this, we inject two methods to the response:
 
-- next: returns a Promise() and also receives a callback
-- hasNext: returns a boolean
+- next: returns a Promise() and also receives a callback with the next page
+- hasNext: returns a boolean if a next page exists
+- prev: returns a Promise() and also recieves a callback with the previous page
+- hasPrev: returns a boolean if a previous page exists
 
-With this, you can check if the results have a next page and actually get it. Let's see an example:
+With this, you can check if the results have a next or previous page and actually get it. Let's see an example with next page:
 
 ```javascript
 mercadopago.payment.search({
