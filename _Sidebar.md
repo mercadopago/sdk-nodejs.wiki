@@ -18,6 +18,8 @@ Contents:
 
 [**Schema Validation**](https://github.com/mercadopago/px-nodejs/wiki/Schema-Validation)
 
+[**Response & Error**](https://github.com/mercadopago/px-nodejs/wiki/Response-&-Error)
+
 [**Pagination**](https://github.com/mercadopago/px-nodejs/wiki/Pagination)
 
 [**IPN**](https://github.com/mercadopago/px-nodejs/wiki/IPN)
