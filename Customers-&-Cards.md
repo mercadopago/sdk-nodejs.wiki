@@ -8,6 +8,12 @@ The methods available for customers are:
 mercadopago.customers.create(payload, configurations, callback);
 ````
 
+- save - Create a Customer
+
+```javascript
+mercadopago.customers.save(payload, configurations, callback);
+````
+
 - update - Update a Customer
 
 ```javascript
@@ -18,6 +24,12 @@ mercadopago.customers.update(payload, configurations, callback);
 
 ```javascript
 mercadopago.customers.get(id, configurations, callback);
+````
+
+- findById - Get a Customer
+
+```javascript
+mercadopago.customers.findById(id, configurations, callback);
 ````
 
 - search - Searching Payments
@@ -42,6 +54,12 @@ The methods available for cards are:
 mercadopago.customers.cards.create(payload, configurations, callback);
 ````
 
+- save - Create a Card
+
+```javascript
+mercadopago.customers.cards.save(payload, configurations, callback);
+````
+
 > Inside the payload you need to send the id that is going to be the one for the customer_id
 
 - update - Update a Card
@@ -56,6 +74,12 @@ mercadopago.customers.cards.update(payload, configurations, callback);
 
 ```javascript
 mercadopago.customers.cards.get(customer_id, configurations, callback);
+````
+
+- findById - Get a Card
+
+```javascript
+mercadopago.customers.cards.findById(customer_id, configurations, callback);
 ````
 
 - all - Get all the cards for an specific customer
