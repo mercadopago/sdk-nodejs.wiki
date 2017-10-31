@@ -6,6 +6,12 @@ The methods available on preapproval are:
 mercadopago.preapproval.create(payload, configurations, callback);
 ````
 
+- save - Create a Pre Approval
+
+```javascript
+mercadopago.preapproval.save(payload, configurations, callback);
+````
+
 - update - Update a Pre Approval
 
 ```javascript
@@ -16,6 +22,12 @@ mercadopago.preapproval.update(payload, configurations, callback);
 
 ```javascript
 mercadopago.preapproval.get(id, configurations, callback);
+````
+
+- findById - Get a Pre Approval
+
+```javascript
+mercadopago.preapproval.findById(id, configurations, callback);
 ````
 
 - search - Searching Pre Approvals
