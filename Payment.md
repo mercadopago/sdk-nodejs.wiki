@@ -6,6 +6,12 @@ The methods available on payment are:
 mercadopago.payment.create(payload, configurations, callback);
 ````
 
+- save - Create a Payment
+
+```javascript
+mercadopago.payment.save(payload, configurations, callback);
+````
+
 - update - Update a Payment
 
 ```javascript
@@ -16,6 +22,12 @@ mercadopago.payment.update(payload, configurations, callback);
 
 ```javascript
 mercadopago.payment.get(id, configurations, callback);
+````
+
+- findById - Get a Payment
+
+```javascript
+mercadopago.payment.findById(id, configurations, callback);
 ````
 
 - search - Searching Payments
