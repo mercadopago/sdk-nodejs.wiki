@@ -28,7 +28,7 @@ Payment:
 To simplify this flow, we provide a IPN Manager that will make the request to the endpoint thats appropriate. To use it you need to pass the request to the IPN Manager. Let's see how it works:
 
 ```javascript
-mercadopago.ipn.manager(request).then(function (response) {
+mercadopago.ipn.manage(request).then(function (response) {
   console.log(response);
 }).then(function (error) {
   console.log(error);
