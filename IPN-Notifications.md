@@ -1,6 +1,6 @@
 ### IPN Notifications (Webhook)
 
-MercadoPago API sends notifications from [payments](https://www.mercadopago.com.ar/developers/en/api-docs/basic-checkout/ipn/) and[subscriptions](https://www.mercadopago.com.ar/developers/es/api-docs/recurring/ipn/) done. The notification comes with the following parameters:
+MercadoPago API sends notifications from [payments](https://www.mercadopago.com.ar/developers/en/api-docs/basic-checkout/ipn/) and [subscriptions](https://www.mercadopago.com.ar/developers/es/api-docs/recurring/ipn/) done. The notification comes with the following parameters:
 
 - topic: Identifies what kind of resource is
 
