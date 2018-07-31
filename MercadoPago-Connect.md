@@ -1,3 +1,5 @@
+# Getting the credentials
+
 The methods available for MercadoPago Connect are the following:
 
 - sendAuthorizationCode - Send a request to an specific URI with an authorization_code
@@ -48,12 +50,7 @@ The output will be this:
     "scope": "offline_access read write"
 }
 ```
-- getCredentialsAndConfigure - Get your personal credentials from MercadoPago API and Connect the SDK
 
-```javascript
-mercadopago.connect.getCredentialsAndConfigure('ACCESS_TOKEN','AUTHORIZATION_CODE', 'http://www.mywebsite.com/mercadopago/webhook').then(function (response) {
-  console.log('Now i can use the SDK and charge using my name');
-});
-```
+# Using the credentials
 
-Once you do this, the SDK will be configure with your user. The operations that you perform are going to be made with your name. The output of this function will be the same as _getCredentials_.
+Now that you have the merchant credentials, you can use them to generate any kind of operation in his name. When you want to use it, you just need to use the `access_token` configuration to override it. [If you wan't to know how, click here](https://github.com/mercadopago/dx-nodejs/wiki/Usage).
