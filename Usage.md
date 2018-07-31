@@ -96,6 +96,32 @@ On the second try you are sending the same idempotency that identifies the previ
 
 Also, you can save the idempotency and the original JSON payload to retry it later.
 
+- access_token
+
+If you want, you can override the `access_token` configured. If you are using MP Connect and you wan't to impersonate a Merchant using his credentials you can override it on the operation you wan't to execute. For example:
+
+```javascript
+var payment = {
+  description: 'Buying a PS4',
+  transaction_amount: 10500,
+  payment_method_id: 'rapipago',
+  payer: {
+    email: 'test_user_3931694@testuser.com',
+    identification: {
+      type: 'DNI',
+      number: '34123123'
+    }
+  }
+};
+
+mercadopago.payment.create(payment, {
+  access_token: 'MY_MERCHANT_ACCESS_TOKEN',
+}).then(function (mpResponse) {
+});
+```
+
+In this example a Payment is going to be created using my merchant access_token ('MY_MERCHANT_ACCESS_TOKEN')
+
 #### Callback Parameter
 
 The callback is optional. If you are going to use promises you can avoid sending it:
