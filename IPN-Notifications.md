@@ -20,7 +20,7 @@ Merchant Order:
 
 Payment:
 ```
-/collections/notifications/[ID]?access_token=[ACCESS_TOKEN] 
+/v1/payments/[ID]?access_token=[ACCESS_TOKEN] 
 ```
 
 ### IPN Manager
