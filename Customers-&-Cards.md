@@ -41,7 +41,7 @@ mercadopago.customers.search(configurations, callback);
 - Remove - Remove a Customer
 
 ```javascript
-mercadopago.customers.remove(id, configurations, callback);
+mercadopago.customers.delete(id, configurations, callback);
 ```
 
 ### Cards
@@ -91,4 +91,4 @@ mercadopago.customers.cards.all(customer_id, card_id, configurations, callback);
 - Remove - Remove a card
 
 ```javascript
-mercadopago.customers.cards.remove(customer_id, card_id, configurations, callback);
+mercadopago.customers.cards.delete(customer_id, card_id, configurations, callback);
